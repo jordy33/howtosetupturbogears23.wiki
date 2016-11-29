@@ -10,5 +10,9 @@ Both virtualenv and virtualenvwrapper can be installed via pip. Install virtuale
 pip install virtualenv
 pip install virtualenvwrapper
 ```
-
-
+### Configuration
+In order to use virtualenvwrapper you should add two lines to your shell startup file (e.g., .bash_profile):
+```
+export WORKON_HOME=$HOME/.virtualenvs
+source /usr/local/bin/virtualenvwrapper.sh
+```

@@ -10,7 +10,7 @@ pip install turbogears2 tg.devtools
 ```
 3. Create an empty project:
 ```
-gearbox quickstart -s -n -m project1```
+gearbox quickstart -s -n -m project1
 
 ```
 The quickstart command creates the Turbogears project also the command provides a bunch of options 

@@ -36,5 +36,5 @@ optional arguments:
   --minimal-quickstart  Throw away example boilerplate from quickstart project  
  
 ```
-gearbox quickstart -s -n -m project1
+cd project1
 ```

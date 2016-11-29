@@ -9,10 +9,7 @@ Install Turbo Gears Framework and tools:
 pip install turbogears2 tg.devtools
 ```
 Create an empty project:
-```
-gearbox quickstart -s -n -m project1
-
-```objc
+```gearbox quickstart -s -n -m project1
 The quickstart command creates the Turbogears project also the command provides a bunch of options 
 to choose which template engine to use, which database engine to use various other options:
 

@@ -2,15 +2,17 @@ Create a Turbo Gears Project
 
 1. Create an environment, will name the environment project1env:
 ```
-mkvirtualenv --no-site-packages project1env```
+mkvirtualenv --no-site-packages project1env
+```
 2. Install Turbo Gears Framework and tools:
 ```
-pip install turbogears2 tg.devtools```
+pip install turbogears2 tg.devtools
+```
 3. Create an empty project:
 ```
 gearbox quickstart -s -n -m project1```
 
-```objc
+```
 The quickstart command creates the Turbogears project also the command provides a bunch of options 
 to choose which template engine to use, which database engine to use various other options:
 

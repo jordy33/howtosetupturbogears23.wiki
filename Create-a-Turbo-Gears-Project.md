@@ -1,14 +1,14 @@
 Create a Turbo Gears Project
 
-1. Create an environment, will name the environment project1env:
+Create an environment, will name the environment project1env:
 ```
 mkvirtualenv --no-site-packages project1env
 ```
-2. Install Turbo Gears Framework and tools:
+Install Turbo Gears Framework and tools:
 ```
 pip install turbogears2 tg.devtools
 ```
-3. Create an empty project:
+Create an empty project:
 ```
 gearbox quickstart -s -n -m project1
 

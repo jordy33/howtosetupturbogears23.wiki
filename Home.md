@@ -16,3 +16,11 @@ In order to use virtualenvwrapper you should add two lines to your shell startup
 export WORKON_HOME=$HOME/.virtualenvs
 source /usr/local/bin/virtualenvwrapper.sh
 ```
+The first line tells virtualenvwrapper where to store the virtualenvs that will be created and used. The example above stores them in a folder called .virtualenvs inside your home folder. The first line runs the shell script to set up the virtualenvwrapper commands and should point to the location where virtualenvwrapper was installed.
+There are a lot of commands available with virtualenvwrapper, all of which are well documented. In my experience, the following are the commands you will use most often:
+```
+mkvirtualenv - used to create a new virtual environment. When you create a new environment it automatically becomes the active environment.
+rmvirtualenv - used to remove an existing virtual environment. The environment must be deactivated (see below) before it can be removed.
+workon - used to activate a virtual environment. Will also list all existing virtual environments if no argument is passed.
+deactivate - used to deactivate the currently active virtual environment. Note that workon will automatically deactivate the current environment before activating a new one.
+```

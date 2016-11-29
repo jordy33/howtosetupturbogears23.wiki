@@ -12,7 +12,7 @@ Create an empty project:
 ```
 gearbox quickstart -s -n -m project1
 
-```
+```objc
 The quickstart command creates the Turbogears project also the command provides a bunch of options 
 to choose which template engine to use, which database engine to use various other options:
 
@@ -34,4 +34,3 @@ optional arguments:
   --skip-genshi         Disables Genshi default template
   --minimal-quickstart  Throw away example boilerplate from quickstart project
 ```
-

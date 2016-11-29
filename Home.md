@@ -15,3 +15,11 @@ pip install virtualenv
 pip install virtualenvwrapper
 `
 
+   <pre>
+   **Hello** `world`.
+
+   ```javascript
+   alert('Hello syntax highlighting.');
+   ```
+   </pre>
+
